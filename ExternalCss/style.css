@@ -1,0 +1,30 @@
+body
+{
+    background-color: beige;
+    font-family: Arial;
+    text-align: center;
+
+}
+h1{
+    color: aqua;
+    font-size: 20px;
+
+}
+
+p
+{
+color: brown;
+font-size: 50px;
+}
+
+h2
+{
+    color: aquamarine;
+}
+
+button
+{
+    background-color: blue;
+    color: bisque;
+    border: name;
+}

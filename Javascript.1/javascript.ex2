@@ -1,0 +1,9 @@
+<html>
+    <head>
+        <title> INTERNAL JS</title>
+        <script>
+            console.log("hello")
+            console.log()
+        </script>
+    </head>
+</html>

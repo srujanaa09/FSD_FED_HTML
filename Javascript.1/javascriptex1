@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Java SCRIPT</title>
+</head>
+<body>
+
+    <h1>hello</h1>
+
+    <h2 id="hcontent">Welcome to JavaScript</h2>
+
+    <h3>hello JavaScript</h3>
+
+    <button type="button"
+    onclick='document.getElementById("hcontent").innerHTML="hello!"'>
+        Click Me
+    </button>
+
+</body>
+</html>
